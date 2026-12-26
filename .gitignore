@@ -1,0 +1,16 @@
+*
+!*/
+!*.md
+!*.py
+!*.html
+!*.svg
+!*.json
+!VERSION
+!.gitignore
+/work/
+/private/
+/exports/
+/inputs/
+**/local.*
+__pycache__/
+*.pyc

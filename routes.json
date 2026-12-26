@@ -1,0 +1,59 @@
+{
+  "version": "6.0.0",
+  "roles": "agents/studio-director.md",
+  "routes": {
+    "cover": [
+      "evidence-desk",
+      "campus-identity",
+      "discipline-story",
+      "editorial-copy",
+      "concept-lab",
+      "key-art",
+      "type-rank",
+      "image-brief",
+      "letter-press",
+      "finish-review"
+    ],
+    "value": [
+      "evidence-desk",
+      "campus-identity",
+      "value-careers",
+      "discipline-story",
+      "editorial-copy",
+      "concept-lab",
+      "key-art",
+      "type-rank",
+      "image-brief",
+      "series-topic",
+      "finish-review"
+    ],
+    "topic": [
+      "evidence-desk",
+      "series-topic",
+      "discipline-story",
+      "editorial-copy",
+      "concept-lab",
+      "key-art",
+      "type-rank",
+      "image-brief",
+      "finish-review"
+    ],
+    "edit": [
+      "surgical-revision",
+      "evidence-desk",
+      "type-rank",
+      "letter-press",
+      "finish-review"
+    ],
+    "prompt": [
+      "campus-identity",
+      "discipline-story",
+      "key-art",
+      "image-brief"
+    ],
+    "audit": [
+      "finish-review",
+      "surgical-revision"
+    ]
+  }
+}
